@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cosmic-navy: #142850;
+  --color-electric-blue: #3A86FF;
+  --color-aqua-blue: #4CC9F0;
+  --color-rocket-orange: #FF7B00;
+  --color-solar-yellow: #FFD60A;
+  --color-science-green: #38B000;
+  --color-cloud-white: #FFFFFF;
+  --color-deep-space: #0D1B3E;
+  --color-card-bg: #FFFFFF;
+  --color-text-dark: #142850;
+  --color-text-light: #5A6B8A;
+  
+  --font-display: 'Fredoka One', cursive;
+  --font-sans: 'Nunito', sans-serif;
+  --font-body: 'Quicksand', sans-serif;
+}
+
+/* ============================================
+   ANIMATIONS
+   ============================================ */
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-15px); }
+}
+@keyframes rocketLaunch {
+  0% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-30px) rotate(-5deg); }
+  100% { transform: translateY(0) rotate(0deg); }
+}
+@keyframes orbitRotate {
+  from { transform: rotate(0deg) translateX(80px) rotate(0deg); }
+  to { transform: rotate(360deg) translateX(80px) rotate(-360deg); }
+}
+@keyframes starTwinkle {
+  0%, 100% { opacity: 0.4; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.5); }
+}
+@keyframes pulse {
+  0%, 100% { opacity: 0.6; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.05); }
+}
+@keyframes shimmer {
+  0% { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+@keyframes atomSpin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+@keyframes beakerBubble {
+  0% { transform: translateY(0); opacity: 1; }
+  100% { transform: translateY(-40px); opacity: 0; }
+}
+
+.animate-fadeInUp { animation: fadeInUp 0.7s ease-out forwards; }
+.animate-fadeIn { animation: fadeIn 0.5s ease-out forwards; }
+.animate-float { animation: float 5s ease-in-out infinite; }
+.animate-rocketLaunch { animation: rocketLaunch 3s ease-in-out infinite; }
+.animate-starTwinkle { animation: starTwinkle 2s ease-in-out infinite; }
+.animate-pulseSoft { animation: pulse 3s ease-in-out infinite; }
+.animate-atomSpin { animation: atomSpin 8s linear infinite; }
+.animate-shimmer {
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+  background-size: 200% 100%;
+  animation: shimmer 3s infinite;
+}
+
+* { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-cosmic-navy);
+  color: var(--color-text-dark);
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+::selection {
+  background-color: rgba(255, 123, 0, 0.3);
+  color: var(--color-cloud-white);
+}
+
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: var(--color-cosmic-navy); }
+::-webkit-scrollbar-thumb { background: var(--color-electric-blue); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: var(--color-rocket-orange); }
+
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.reveal.visible { opacity: 1; transform: translateY(0); }
+
+.card-hover {
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.card-hover:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(58, 134, 255, 0.2);
+}
