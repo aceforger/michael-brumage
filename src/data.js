@@ -36,10 +36,10 @@ Readers may find that they want to try some of the investigations Douggie engage
 People love good stories, and teachers love good stories with a point. These stories offer something for everyone. Parents will enjoy reading the stories with their children and remembering what it was like to be curious.`,
   genre: "Children's Science / Educational",
   themes: ["STEM Education", "Scientific Inquiry", "Physical Science", "Life Science", "Earth Science", "Problem Solving"],
-  availability: "Available in Paperback and eBook",
+  availability: "Available on Amazon",
   quote: "His endless energy and enthusiasm toward science will motivate readers of all ages.",
   purchaseLinks: [
-    { name: "Amazon", url: "#" },
+    { name: "Amazon", url: "https://www.amazon.com/Douggies-Super-Science-Adventures-Generation-ebook/dp/B0G8QNF6YM/ref=sr_1_1?dib=eyJ2IjoiMSJ9.tMs73jVdhSw80b7asUIZE_fGcoqV9BhWmLdvv_zfYxFg0Q3fI8dbMie3fTOgeMY2blUJb0LwG8OpC6RMhnjggU6vTcZVd9iQFGGdRakyT6o.1Ain6lUOlprfWjbNXelCc_kVoUI3qBnLMdyyEwpUf0k&dib_tag=se&keywords=Michael+Brumage&qid=1782162725&s=books&sr=1-1" },
   ],
 };
 
